@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Nadine Elbaz – Front-End Developer Portfolio</title>
+<meta name="description" content="Portfolio of Nadine Elbaz, a Computer and Artificial Intelligence student interested in front-end development.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700;800&family=Figtree:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <div class="wrap bar">
+    <a class="logo" href="#top" aria-label="Nadine, back to top"><span class="mark" aria-hidden="true">N</span><span class="word">Nadine<i>.</i></span></a>
+    <nav id="nav" aria-label="Main">
+      <ul>
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#education">Education</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact me</a></li>
+      </ul>
+    </nav>
+    <div class="tools">
+      <button class="icon-btn" id="theme" aria-label="Switch to dark theme" title="Switch theme">☾</button>
+      <button class="icon-btn" id="menu" aria-label="Open menu" aria-expanded="false" aria-controls="nav">☰</button>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <h1>I build fast,<br> clear<br> websites.</h1>
+        <p>I’m Nadine Elbaz, a front-end developer who turns ideas into responsive, accessible websites. I enjoy creating clean, user-friendly interfaces and continuously developing my skills in web development.</p>
+        <div class="btns">
+          <a class="btn primary" href="#projects">See my projects</a>
+          <a class="btn" href="#contact">Contact me</a>
+        </div>
+      </div>
+      <figure class="frame"><img class="photo" src="images/nadine.jpg" width="800" height="800" alt="Portrait of Nadine Elbaz smiling, wearing a blue hijab and a black blazer">
+        <span class="tag t1" aria-hidden="true">Web design</span>
+        <span class="tag t2" aria-hidden="true">JavaScript</span>
+        <span class="tag t3" aria-hidden="true">AI student</span>
+        <span class="tag t4" aria-hidden="true">Learn · Build · Grow</span>
+      </figure>
+    </div>
+  </section>
+
+  <section class="block" id="about">
+    <div class="wrap">
+      <div class="head">
+        <div><h2>About</h2></div>
+        <div class="about">
+          <p>I’m Nadine Elbaz, a Computer and Artificial Intelligence student passionate about Front-End Development.</p>
+          <p>I build responsive, user-friendly websites using HTML, CSS, JavaScript, and Bootstrap. I’m also learning Python and using Git and GitHub to manage and share my work.</p>
+          <p>I enjoy turning ideas into clear digital experiences, solving problems, and learning new technologies. I’m always looking to grow my skills through practical projects and new opportunities.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="block" id="skills">
+    <div class="wrap">
+      <div class="head">
+        <div><h2>Skills</h2><p class="lead">The tools I’m using and growing in right now.</p></div>
+        <div class="skills">
+          <div>
+            <h3>Front end</h3>
+            <div class="skill"><div>HTML <small>Advanced</small></div><div class="meter" style="--v:90%"><span></span></div></div>
+            <div class="skill"><div>CSS <small>Advanced</small></div><div class="meter" style="--v:85%"><span></span></div></div>
+            <div class="skill"><div>JavaScript <small>Intermediate</small></div><div class="meter" style="--v:70%"><span></span></div></div>
+            <div class="skill"><div>Bootstrap <small>Intermediate</small></div><div class="meter" style="--v:75%"><span></span></div></div>
+            <div class="skill"><div>Python <small>Beginner</small></div><div class="meter" style="--v:45%"><span></span></div></div>
+            <div class="skill"><div>Git &amp; GitHub <small>Beginner</small></div><div class="meter" style="--v:45%"><span></span></div></div>
+          </div>
+          <div>
+            <h3>Strengths</h3>
+            <div class="skill"><div>Responsive design <small>Advanced</small></div><div class="meter" style="--v:85%"><span></span></div></div>
+            <div class="skill"><div>Problem solving <small>Advanced</small></div><div class="meter" style="--v:85%"><span></span></div></div>
+            <div class="skill"><div>Teamwork <small>Advanced</small></div><div class="meter" style="--v:88%"><span></span></div></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="block" id="education">
+    <div class="wrap">
+      <div class="head">
+        <div><h2>Education</h2><p class="lead">What I’m studying and learning.</p></div>
+        <ol class="timeline">
+          <li>
+            <time>Sep 2024 – Present</time>
+            <h3>Computer and Artificial Intelligence</h3>
+            <p>Damietta University. Currently studying.</p>
+          </li>
+          <li>
+            <time>Sep 2026 – Dec 2026</time>
+            <h3>National Telecommunication Institute</h3>
+            <p>المعهد القومي للاتصالات</p>
+          </li>
+        </ol>
+      </div>
+    </div>
+  </section>
+
+  <section class="block" id="projects">
+    <div class="wrap">
+      <h2 class="solo">Projects</h2>
+      <div class="grid">
+        <article class="card" data-c="web">
+          <div class="thumb"><img src="images/kglow.jpg" alt="Woman with glowing skin, from the K-GLOW website" loading="lazy" width="552" height="555"><span class="badge">K-GLOW</span></div>
+          <div class="in">
+            <p class="kind">Web design and development, team project</p>
+            <h3>K-GLOW Korean Beauty Store</h3>
+            <p>A Korean beauty e-commerce website featuring skincare and haircare products, with a clean shopping experience inspired by modern Korean beauty brands.</p>
+            <div class="tags"><span>HTML</span><span>CSS</span><span>JavaScript</span></div>
+            <div class="links"><a href="https://nadineelbaz62-glitc.github.io/K-glow/" target="_blank" rel="noopener">View project</a></div>
+          </div>
+        </article>
+        <article class="card" data-c="web">
+          <div class="thumb">
+            <img src="images/sarab.jpg" alt="Home page of the Sarab fast food restaurant website" loading="lazy" width="900" height="478">
+            <span class="badge">Restaurant</span>
+          </div>
+          <div class="in">
+            <p class="kind">Web design and development</p>
+            <h3>Sarab Fast Food Restaurant</h3>
+            <p>A responsive restaurant website designed with a clean layout, featuring a menu, chefs section, reservation information, customer reviews, and contact details.</p>
+            <div class="tags"><span>HTML</span><span>CSS</span></div>
+            <div class="links"><a href="https://nadineelbaz62-glitc.github.io/Restaurant/" target="_blank" rel="noopener">View project</a></div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="block" id="contact">
+    <div class="wrap contact">
+      <div>
+        <h2 class="solo">Contact me</h2>
+        <p class="note">Have an opportunity, project or question? Send a message and I’ll reply as soon as I can.</p>
+        <div class="social-links" aria-label="Social media links">
+          <a class="social-icon" href="https://www.linkedin.com/in/nadine-elbaz-0a3110414" target="_blank" rel="noopener" aria-label="LinkedIn" title="LinkedIn">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5.2 3.5a2 2 0 1 1 0 4 2 2 0 0 1 0-4ZM3.5 9h3.4v11H3.5V9Zm5.5 0h3.3v1.5h.1A3.7 3.7 0 0 1 15.7 8c3.5 0 4.2 2.3 4.2 5.3V20h-3.5v-5.9c0-1.4 0-3.2-2-3.2s-2.3 1.5-2.3 3.1V20H9V9Z"/></svg>
+          </a>
+          <a class="social-icon" href="https://github.com/nadineelbaz62-glitc" target="_blank" rel="noopener" aria-label="GitHub" title="GitHub">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 .9a11.1 11.1 0 0 0-3.5 21.6c.6.1.8-.3.8-.6v-2.1c-3.2.7-3.9-1.4-3.9-1.4-.5-1.3-1.3-1.6-1.3-1.6-1.1-.8.1-.8.1-.8 1.2.1 1.8 1.2 1.8 1.2 1.1 1.8 2.8 1.3 3.4 1 .1-.8.4-1.3.7-1.6-2.6-.3-5.3-1.3-5.3-5.8 0-1.3.5-2.3 1.2-3.1-.1-.3-.5-1.5.1-3.1 0 0 1-.3 3.2 1.2a11 11 0 0 1 5.8 0c2.2-1.5 3.2-1.2 3.2-1.2.6 1.6.2 2.8.1 3.1.8.8 1.2 1.8 1.2 3.1 0 4.5-2.7 5.5-5.3 5.8.4.3.7 1 .7 2v3c0 .3.2.7.8.6A11.1 11.1 0 0 0 12 .9Z"/></svg>
+          </a>
+          <a class="social-icon" href="mailto:nadineelbaz62@gmail.com" aria-label="Email Nadine" title="Gmail">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5h18a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2Zm0 2v.3l9 6.2 9-6.2V7H3Zm18 10V9.7l-9 6.1-9-6.1V17h18Z"/></svg>
+          </a>
+        </div>
+      </div>
+      <form id="form" novalidate>
+        <label>Name<input id="n" name="name" autocomplete="name"><span class="err" id="en"></span></label>
+        <label>Email<input id="e" name="email" type="email" autocomplete="email"><span class="err" id="ee"></span></label>
+        <label>Message<textarea id="m" name="message"></textarea><span class="err" id="em"></span></label>
+        <button class="btn primary" type="submit">Send message</button>
+        <p id="status" role="status"></p>
+      </form>
+    </div>
+  </section>
+</main>
+
+<footer><div class="wrap">© <span id="yr">2026</span> Nadine Elbaz. Built with HTML, CSS and JavaScript.</div></footer>
+
+<script src="script.js"></script>
+</body>
+</html>
